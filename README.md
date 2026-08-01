@@ -61,7 +61,7 @@ The application retrieves relevant schemes from a knowledge base, evaluates elig
         Gemini / Groq LLM Eligibility Check
                        │
                        ▼
-         Personalized Scheme Recommendations
+         Personalized Scheme Recommendations On Chatbot
 ```
 
 ---
@@ -120,42 +120,6 @@ SHAYAK/
 └── README.md
 ```
 
----
-
-# Installation
-
-## Clone the Repository
-
-```bash
-git clone https://github.com/keshavpareek369/SHAYAK.git
-cd SHAYAK
-```
-
-## Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### Windows
-
-```bash
-venv\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash
-source venv/bin/activate
-```
-
-## Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 # Environment Variables
 
